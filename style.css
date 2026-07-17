@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  /* background-color: white; */
+  background-color: #121212;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  height: 80px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.logo {
+  font-size: 30px;
+  text-decoration: none;
+  color: #d4af37;
+}
+.navbar a {
+  text-decoration: none;
+  color: #d4af37;
+  margin-right: 20px;
+}
+
+.navbar button {
+  margin-right: 20px;
+  background-color: #d4af37;
+  color: black;
+  border-radius: 20px;
+  padding: 12px 24px;
+  border: none;
+  font-weight: 16px;
+}
+
+#hero {
+  width: 100%;
+  padding-top: 80px;
+  display: flex;
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.767), rgba(0, 0, 0, 0.767)),
+    url("https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?q=80&w=1674&auto=format&fit=crop");
+  background-position: cover;
+  background-repeat: no-repeat;
+}
+.container {
+  min-width: 320px;
+  height: 100%;
+  max-width: 1200px;
+  width: 100%;
+  /* border: 1px solid white ; */
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin: 0 auto;
+}
+h1 {
+  color: #d4af37;
+  font-size: 50px;
+}
+p {
+  color: grey;
+  font-size: 30px;
+}
+
+.button {
+  padding-top: 10px;
+  padding-bottom: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu {
+  border-radius: 20px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  width: 200px;
+  border: none;
+  font-weight: 16px;
+  background-color: #d4af37;
+}
+.about {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  margin-top: 100px;
+  /* border: 5px solid red; */
+}
+.about1 {
+  border: 1px solid black;
+  width: 100%;
+  height: 100vh;
+  border-radius: 100px;
+  text-align: center;
+  justify-content: center;
+  align-content: center;
+  background-color: #1e1e1e;
+}
+.aboutimg {
+  border: 1px solid black;
+  width: 100%;
+  height: 100vh;
+  border-radius: 100px;
+  text-align: center;
+  justify-content: center;
+  align-content: center;
+  background-color: #1e1e1e;
+  background: url("https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?q=80&w=1674&auto=format&fit=crop");
+  margin-right: 10px;
+}
+
+.redwine {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background-color: #1e1e1e;
+  padding: 10px;
+}
+.redwine div {
+  background-color: #1e1e1e;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+}
